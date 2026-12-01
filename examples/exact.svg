@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 532" width="1040" height="532" role="img" aria-labelledby="report-title report-description" font-family="system-ui, sans-serif" font-size="14" fill="#16333f">
+  <title id="report-title">Two Shadow Block</title>
+  <desc id="report-description">Isometric sculpture with 194 cubes. The front shadow has 0 missing pixels and the side shadow has 0.</desc>
+  <rect width="1040" height="532" fill="#f4f8f8" />
+  <text x="32" y="63" font-size="35" font-weight="700">Two Shadow Block</text>
+  <g id="sculpture">
+    <rect x="32" y="94" width="480" height="406" rx="16" fill="#fff" stroke="#d5e1e4" />
+    <text x="54" y="132" font-size="19" font-weight="700">Sculpture</text>
+    <text x="490" y="132" text-anchor="end" fill="#435b63">194 cubes</text>
+    <g stroke="#28535b" stroke-width="0.8" stroke-linejoin="round">
+      <polygon points="272.00,256.00 289.32,266.00 272.00,276.00 254.68,266.00" fill="#b1dfdc" />
+      <polygon points="254.68,266.00 272.00,276.00 254.68,286.00 237.36,276.00" fill="#b1dfdc" />
+      <polygon points="289.32,266.00 306.64,276.00 289.32,286.00 272.00,276.00" fill="#b1dfdc" />
+      <polygon points="237.36,276.00 254.68,286.00 237.36,296.00 220.04,286.00" fill="#b1dfdc" />
+      <polygon points="306.64,276.00 323.96,286.00 306.64,296.00 289.32,286.00" fill="#b1dfdc" />
+      <polygon points="220.04,286.00 237.36,296.00 220.04,306.00 202.72,296.00" fill="#b1dfdc" />
+      <polygon points="272.00,256.00 289.32,266.00 272.00,276.00 254.68,266.00" fill="#b1dfdc" />
+      <polygon points="323.96,286.00 341.28,296.00 323.96,306.00 306.64,296.00" fill="#b1dfdc" />
+      <polygon points="202.72,296.00 220.04,306.00 202.72,316.00 185.40,306.00" fill="#b1dfdc" />
+      <polygon points="254.68,266.00 272.00,276.00 254.68,286.00 237.36,276.00" fill="#b1dfdc" />
+      <polygon points="341.28,296.00 358.60,306.00 341.28,316.00 323.96,306.00" fill="#b1dfdc" />
+      <polygon points="185.40,306.00 202.72,316.00 185.40,326.00 168.08,316.00" fill="#b1dfdc" />
+      <polygon points="272.00,216.00 289.32,226.00 272.00,236.00 254.68,226.00" fill="#b1dfdc" />
+      <polygon points="237.36,276.00 254.68,286.00 237.36,296.00 220.04,286.00" fill="#b1dfdc" />
+      <polygon points="358.60,306.00 375.92,316.00 358.60,326.00 341.28,316.00" fill="#b1dfdc" />
+      <polygon points="168.08,316.00 185.40,326.00 168.08,336.00 150.76,326.00" fill="#b1dfdc" />
+      <polygon points="220.04,286.00 237.36,296.00 220.04,306.00 202.72,296.00" fill="#b1dfdc" />
+      <polygon points="289.32,226.00 306.64,236.00 289.32,246.00 272.00,236.00" fill="#b1dfdc" />
+      <polygon points="375.92,316.00 393.24,326.00 375.92,336.00 358.60,326.00" fill="#b1dfdc" />
+      <polygon points="133.44,356.00 150.76,366.00 150.76,346.00 133.44,336.00" fill="#64a4aa" />
+      <polygon points="150.76,326.00 168.08,336.00 150.76,346.00 133.44,336.00" fill="#b1dfdc" />
+      <polygon points="254.68,206.00 272.00,216.00 254.68,226.00 237.36,216.00" fill="#b1dfdc" />
+      <polygon points="202.72,296.00 220.04,306.00 202.72,316.00 185.40,306.00" fill="#b1dfdc" />
+      <polygon points="306.64,236.00 323.96,246.00 306.64,256.00 289.32,246.00" fill="#b1dfdc" />
+      <polygon points="410.56,356.00 393.24,366.00 393.24,346.00 410.56,336.00" fill="#397784" />
+      <polygon points="393.24,326.00 410.56,336.00 393.24,346.00 375.92,336.00" fill="#b1dfdc" />
+      <polygon points="237.36,216.00 254.68,226.00 237.36,236.00 220.04,226.00" fill="#b1dfdc" />
+      <polygon points="168.08,336.00 185.40,346.00 185.40,326.00 168.08,316.00" fill="#64a4aa" />
+      <polygon points="185.40,306.00 202.72,316.00 185.40,326.00 168.08,316.00" fill="#b1dfdc" />
+      <polygon points="150.76,366.00 168.08,376.00 168.08,356.00 150.76,346.00" fill="#64a4aa" />
+      <polygon points="168.08,336.00 185.40,346.00 168.08,356.00 150.76,346.00" fill="#b1dfdc" />
+      <polygon points="323.96,246.00 341.28,256.00 323.96,266.00 306.64,256.00" fill="#b1dfdc" />
+      <polygon points="358.60,306.00 341.28,316.00 341.28,296.00 358.60,286.00" fill="#397784" />
+      <polygon points="375.92,336.00 358.60,346.00 358.60,326.00 375.92,316.00" fill="#397784" />
+      <polygon points="358.60,306.00 375.92,316.00 358.60,326.00 341.28,316.00" fill="#b1dfdc" />
+      <polygon points="393.24,366.00 375.92,376.00 375.92,356.00 393.24,346.00" fill="#397784" />
+      <polygon points="375.92,336.00 393.24,346.00 375.92,356.00 358.60,346.00" fill="#b1dfdc" />
+      <polygon points="220.04,226.00 237.36,236.00 220.04,246.00 202.72,236.00" fill="#b1dfdc" />
+      <polygon points="185.40,286.00 202.72,296.00 202.72,276.00 185.40,266.00" fill="#64a4aa" />
+      <polygon points="272.00,196.00 289.32,206.00 272.00,216.00 254.68,206.00" fill="#b1dfdc" />
+      <polygon points="185.40,346.00 202.72,356.00 202.72,336.00 185.40,326.00" fill="#64a4aa" />
+      <polygon points="168.08,376.00 185.40,386.00 185.40,366.00 168.08,356.00" fill="#64a4aa" />
+      <polygon points="185.40,346.00 202.72,356.00 185.40,366.00 168.08,356.00" fill="#b1dfdc" />
+      <polygon points="341.28,256.00 358.60,266.00 341.28,276.00 323.96,266.00" fill="#b1dfdc" />
+      <polygon points="341.28,316.00 323.96,326.00 323.96,306.00 341.28,296.00" fill="#397784" />
+      <polygon points="358.60,346.00 341.28,356.00 341.28,336.00 358.60,326.00" fill="#397784" />
+      <polygon points="341.28,316.00 358.60,326.00 341.28,336.00 323.96,326.00" fill="#b1dfdc" />
+      <polygon points="375.92,376.00 358.60,386.00 358.60,366.00 375.92,356.00" fill="#397784" />
+      <polygon points="358.60,346.00 375.92,356.00 358.60,366.00 341.28,356.00" fill="#b1dfdc" />
+      <polygon points="185.40,266.00 202.72,276.00 202.72,256.00 185.40,246.00" fill="#64a4aa" />
+      <polygon points="202.72,236.00 220.04,246.00 202.72,256.00 185.40,246.00" fill="#b1dfdc" />
+      <polygon points="254.68,206.00 272.00,216.00 254.68,226.00 237.36,216.00" fill="#b1dfdc" />
+      <polygon points="202.72,296.00 220.04,306.00 220.04,286.00 202.72,276.00" fill="#64a4aa" />
+      <polygon points="185.40,326.00 202.72,336.00 202.72,316.00 185.40,306.00" fill="#64a4aa" />
+      <polygon points="202.72,296.00 220.04,306.00 202.72,316.00 185.40,306.00" fill="#b1dfdc" />
+      <polygon points="289.32,206.00 306.64,216.00 289.32,226.00 272.00,216.00" fill="#b1dfdc" />
+      <polygon points="202.72,356.00 220.04,366.00 220.04,346.00 202.72,336.00" fill="#64a4aa" />
+      <polygon points="185.40,386.00 202.72,396.00 202.72,376.00 185.40,366.00" fill="#64a4aa" />
+      <polygon points="202.72,356.00 220.04,366.00 202.72,376.00 185.40,366.00" fill="#b1dfdc" />
+      <polygon points="323.96,326.00 306.64,336.00 306.64,316.00 323.96,306.00" fill="#397784" />
+      <polygon points="375.92,296.00 358.60,306.00 358.60,286.00 375.92,276.00" fill="#397784" />
+      <polygon points="358.60,266.00 375.92,276.00 358.60,286.00 341.28,276.00" fill="#b1dfdc" />
+      <polygon points="341.28,356.00 323.96,366.00 323.96,346.00 341.28,336.00" fill="#397784" />
+      <polygon points="323.96,326.00 341.28,336.00 323.96,346.00 306.64,336.00" fill="#b1dfdc" />
+      <polygon points="358.60,386.00 341.28,396.00 341.28,376.00 358.60,366.00" fill="#397784" />
+      <polygon points="341.28,356.00 358.60,366.00 341.28,376.00 323.96,366.00" fill="#b1dfdc" />
+      <polygon points="220.04,246.00 237.36,256.00 237.36,236.00 220.04,226.00" fill="#64a4aa" />
+      <polygon points="237.36,216.00 254.68,226.00 237.36,236.00 220.04,226.00" fill="#b1dfdc" />
+      <polygon points="202.72,276.00 220.04,286.00 220.04,266.00 202.72,256.00" fill="#64a4aa" />
+      <polygon points="220.04,246.00 237.36,256.00 220.04,266.00 202.72,256.00" fill="#b1dfdc" />
+      <polygon points="220.04,306.00 237.36,316.00 237.36,296.00 220.04,286.00" fill="#64a4aa" />
+      <polygon points="202.72,336.00 220.04,346.00 220.04,326.00 202.72,316.00" fill="#64a4aa" />
+      <polygon points="220.04,306.00 237.36,316.00 220.04,326.00 202.72,316.00" fill="#b1dfdc" />
+      <polygon points="306.64,216.00 323.96,226.00 306.64,236.00 289.32,226.00" fill="#b1dfdc" />
+      <polygon points="220.04,366.00 237.36,376.00 237.36,356.00 220.04,346.00" fill="#64a4aa" />
+      <polygon points="202.72,396.00 220.04,406.00 220.04,386.00 202.72,376.00" fill="#64a4aa" />
+      <polygon points="220.04,366.00 237.36,376.00 220.04,386.00 202.72,376.00" fill="#b1dfdc" />
+      <polygon points="306.64,336.00 289.32,346.00 289.32,326.00 306.64,316.00" fill="#397784" />
+      <polygon points="358.60,306.00 341.28,316.00 341.28,296.00 358.60,286.00" fill="#397784" />
+      <polygon points="323.96,366.00 306.64,376.00 306.64,356.00 323.96,346.00" fill="#397784" />
+      <polygon points="306.64,336.00 323.96,346.00 306.64,356.00 289.32,346.00" fill="#b1dfdc" />
+      <polygon points="341.28,396.00 323.96,406.00 323.96,386.00 341.28,376.00" fill="#397784" />
+      <polygon points="323.96,366.00 341.28,376.00 323.96,386.00 306.64,376.00" fill="#b1dfdc" />
+      <polygon points="272.00,196.00 289.32,206.00 272.00,216.00 254.68,206.00" fill="#b1dfdc" />
+      <polygon points="237.36,256.00 254.68,266.00 254.68,246.00 237.36,236.00" fill="#64a4aa" />
+      <polygon points="220.04,286.00 237.36,296.00 237.36,276.00 220.04,266.00" fill="#64a4aa" />
+      <polygon points="237.36,256.00 254.68,266.00 237.36,276.00 220.04,266.00" fill="#b1dfdc" />
+      <polygon points="237.36,316.00 254.68,326.00 254.68,306.00 237.36,296.00" fill="#64a4aa" />
+      <polygon points="220.04,346.00 237.36,356.00 237.36,336.00 220.04,326.00" fill="#64a4aa" />
+      <polygon points="237.36,316.00 254.68,326.00 237.36,336.00 220.04,326.00" fill="#b1dfdc" />
+      <polygon points="341.28,256.00 323.96,266.00 323.96,246.00 341.28,236.00" fill="#397784" />
+      <polygon points="323.96,226.00 341.28,236.00 323.96,246.00 306.64,236.00" fill="#b1dfdc" />
+      <polygon points="289.32,346.00 272.00,356.00 272.00,336.00 289.32,326.00" fill="#397784" />
+      <polygon points="237.36,376.00 254.68,386.00 254.68,366.00 237.36,356.00" fill="#64a4aa" />
+      <polygon points="220.04,406.00 237.36,416.00 237.36,396.00 220.04,386.00" fill="#64a4aa" />
+      <polygon points="237.36,376.00 254.68,386.00 237.36,396.00 220.04,386.00" fill="#b1dfdc" />
+      <polygon points="358.60,286.00 341.28,296.00 341.28,276.00 358.60,266.00" fill="#397784" />
+      <polygon points="341.28,256.00 358.60,266.00 341.28,276.00 323.96,266.00" fill="#b1dfdc" />
+      <polygon points="341.28,316.00 323.96,326.00 323.96,306.00 341.28,296.00" fill="#397784" />
+      <polygon points="306.64,376.00 289.32,386.00 289.32,366.00 306.64,356.00" fill="#397784" />
+      <polygon points="289.32,346.00 306.64,356.00 289.32,366.00 272.00,356.00" fill="#b1dfdc" />
+      <polygon points="323.96,406.00 306.64,416.00 306.64,396.00 323.96,386.00" fill="#397784" />
+      <polygon points="306.64,376.00 323.96,386.00 306.64,396.00 289.32,386.00" fill="#b1dfdc" />
+      <polygon points="237.36,236.00 254.68,246.00 254.68,226.00 237.36,216.00" fill="#64a4aa" />
+      <polygon points="254.68,206.00 272.00,216.00 254.68,226.00 237.36,216.00" fill="#b1dfdc" />
+      <polygon points="306.64,236.00 289.32,246.00 289.32,226.00 306.64,216.00" fill="#397784" />
+      <polygon points="289.32,206.00 306.64,216.00 289.32,226.00 272.00,216.00" fill="#b1dfdc" />
+      <polygon points="254.68,266.00 272.00,276.00 272.00,256.00 254.68,246.00" fill="#64a4aa" />
+      <polygon points="237.36,296.00 254.68,306.00 254.68,286.00 237.36,276.00" fill="#64a4aa" />
+      <polygon points="254.68,266.00 272.00,276.00 254.68,286.00 237.36,276.00" fill="#b1dfdc" />
+      <polygon points="323.96,266.00 306.64,276.00 306.64,256.00 323.96,246.00" fill="#397784" />
+      <polygon points="306.64,236.00 323.96,246.00 306.64,256.00 289.32,246.00" fill="#b1dfdc" />
+      <polygon points="254.68,326.00 272.00,336.00 272.00,316.00 254.68,306.00" fill="#64a4aa" />
+      <polygon points="272.00,356.00 254.68,366.00 254.68,346.00 272.00,336.00" fill="#397784" />
+      <polygon points="237.36,356.00 254.68,366.00 254.68,346.00 237.36,336.00" fill="#64a4aa" />
+      <polygon points="254.68,326.00 272.00,336.00 254.68,346.00 237.36,336.00" fill="#b1dfdc" />
+      <polygon points="341.28,296.00 323.96,306.00 323.96,286.00 341.28,276.00" fill="#397784" />
+      <polygon points="323.96,266.00 341.28,276.00 323.96,286.00 306.64,276.00" fill="#b1dfdc" />
+      <polygon points="323.96,326.00 306.64,336.00 306.64,316.00 323.96,306.00" fill="#397784" />
+      <polygon points="289.32,386.00 272.00,396.00 272.00,376.00 289.32,366.00" fill="#397784" />
+      <polygon points="254.68,386.00 272.00,396.00 272.00,376.00 254.68,366.00" fill="#64a4aa" />
+      <polygon points="272.00,356.00 289.32,366.00 272.00,376.00 254.68,366.00" fill="#b1dfdc" />
+      <polygon points="237.36,416.00 254.68,426.00 254.68,406.00 237.36,396.00" fill="#64a4aa" />
+      <polygon points="254.68,386.00 272.00,396.00 254.68,406.00 237.36,396.00" fill="#b1dfdc" />
+      <polygon points="306.64,416.00 289.32,426.00 289.32,406.00 306.64,396.00" fill="#397784" />
+      <polygon points="289.32,386.00 306.64,396.00 289.32,406.00 272.00,396.00" fill="#b1dfdc" />
+      <polygon points="289.32,246.00 272.00,256.00 272.00,236.00 289.32,226.00" fill="#397784" />
+      <polygon points="254.68,246.00 272.00,256.00 272.00,236.00 254.68,226.00" fill="#64a4aa" />
+      <polygon points="272.00,216.00 289.32,226.00 272.00,236.00 254.68,226.00" fill="#b1dfdc" />
+      <polygon points="306.64,276.00 289.32,286.00 289.32,266.00 306.64,256.00" fill="#397784" />
+      <polygon points="272.00,276.00 289.32,286.00 289.32,266.00 272.00,256.00" fill="#64a4aa" />
+      <polygon points="289.32,246.00 306.64,256.00 289.32,266.00 272.00,256.00" fill="#b1dfdc" />
+      <polygon points="254.68,306.00 272.00,316.00 272.00,296.00 254.68,286.00" fill="#64a4aa" />
+      <polygon points="272.00,276.00 289.32,286.00 272.00,296.00 254.68,286.00" fill="#b1dfdc" />
+      <polygon points="323.96,306.00 306.64,316.00 306.64,296.00 323.96,286.00" fill="#397784" />
+      <polygon points="306.64,276.00 323.96,286.00 306.64,296.00 289.32,286.00" fill="#b1dfdc" />
+      <polygon points="306.64,336.00 289.32,346.00 289.32,326.00 306.64,316.00" fill="#397784" />
+      <polygon points="272.00,336.00 289.32,346.00 289.32,326.00 272.00,316.00" fill="#64a4aa" />
+      <polygon points="289.32,426.00 272.00,436.00 272.00,416.00 289.32,406.00" fill="#397784" />
+      <polygon points="254.68,426.00 272.00,436.00 272.00,416.00 254.68,406.00" fill="#64a4aa" />
+      <polygon points="272.00,396.00 289.32,406.00 272.00,416.00 254.68,406.00" fill="#b1dfdc" />
+      <polygon points="306.64,316.00 289.32,326.00 289.32,306.00 306.64,296.00" fill="#397784" />
+      <polygon points="272.00,316.00 289.32,326.00 289.32,306.00 272.00,296.00" fill="#64a4aa" />
+      <polygon points="289.32,286.00 306.64,296.00 289.32,306.00 272.00,296.00" fill="#b1dfdc" />
+    </g>
+  </g>
+  <g id="front-shadow">
+    <rect x="532" y="94" width="228" height="406" rx="16" fill="#fff" stroke="#d5e1e4" />
+    <text x="554" y="132" font-size="19" font-weight="700">Front shadow</text>
+    <text x="575" y="172" text-anchor="middle" font-size="11" fill="#51666c">1</text>
+    <text x="551" y="197" text-anchor="middle" font-size="11" fill="#51666c">1</text>
+    <text x="597" y="172" text-anchor="middle" font-size="11" fill="#51666c">2</text>
+    <text x="551" y="219" text-anchor="middle" font-size="11" fill="#51666c">2</text>
+    <text x="619" y="172" text-anchor="middle" font-size="11" fill="#51666c">3</text>
+    <text x="551" y="241" text-anchor="middle" font-size="11" fill="#51666c">3</text>
+    <text x="641" y="172" text-anchor="middle" font-size="11" fill="#51666c">4</text>
+    <text x="551" y="263" text-anchor="middle" font-size="11" fill="#51666c">4</text>
+    <text x="663" y="172" text-anchor="middle" font-size="11" fill="#51666c">5</text>
+    <text x="551" y="285" text-anchor="middle" font-size="11" fill="#51666c">5</text>
+    <text x="685" y="172" text-anchor="middle" font-size="11" fill="#51666c">6</text>
+    <text x="551" y="307" text-anchor="middle" font-size="11" fill="#51666c">6</text>
+    <text x="707" y="172" text-anchor="middle" font-size="11" fill="#51666c">7</text>
+    <text x="551" y="329" text-anchor="middle" font-size="11" fill="#51666c">7</text>
+    <text x="729" y="172" text-anchor="middle" font-size="11" fill="#51666c">8</text>
+    <text x="551" y="351" text-anchor="middle" font-size="11" fill="#51666c">8</text>
+    <rect x="564" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="586" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="608" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="630" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="652" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="674" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="696" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="718" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="564" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="586" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="608" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="630" y="204" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="652" y="204" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="674" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="696" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="718" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="564" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="586" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="608" y="226" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="630" y="226" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="652" y="226" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="674" y="226" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="696" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="718" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="564" y="248" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="586" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="608" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="630" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="652" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="674" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="696" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="718" y="248" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="564" y="270" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="586" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="608" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="630" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="652" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="674" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="696" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="718" y="270" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="564" y="292" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="586" y="292" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="608" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="630" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="652" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="674" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="696" y="292" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="718" y="292" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="564" y="314" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="586" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="608" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="630" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="652" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="674" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="696" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="718" y="314" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="564" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="586" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="608" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="630" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="652" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="674" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="696" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="718" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <text x="554" y="393" fill="#435b63">Matches drawing</text>
+  </g>
+  <g id="side-shadow">
+    <rect x="780" y="94" width="228" height="406" rx="16" fill="#fff" stroke="#d5e1e4" />
+    <text x="802" y="132" font-size="19" font-weight="700">Side shadow</text>
+    <text x="823" y="172" text-anchor="middle" font-size="11" fill="#51666c">1</text>
+    <text x="799" y="197" text-anchor="middle" font-size="11" fill="#51666c">1</text>
+    <text x="845" y="172" text-anchor="middle" font-size="11" fill="#51666c">2</text>
+    <text x="799" y="219" text-anchor="middle" font-size="11" fill="#51666c">2</text>
+    <text x="867" y="172" text-anchor="middle" font-size="11" fill="#51666c">3</text>
+    <text x="799" y="241" text-anchor="middle" font-size="11" fill="#51666c">3</text>
+    <text x="889" y="172" text-anchor="middle" font-size="11" fill="#51666c">4</text>
+    <text x="799" y="263" text-anchor="middle" font-size="11" fill="#51666c">4</text>
+    <text x="911" y="172" text-anchor="middle" font-size="11" fill="#51666c">5</text>
+    <text x="799" y="285" text-anchor="middle" font-size="11" fill="#51666c">5</text>
+    <text x="933" y="172" text-anchor="middle" font-size="11" fill="#51666c">6</text>
+    <text x="799" y="307" text-anchor="middle" font-size="11" fill="#51666c">6</text>
+    <text x="955" y="172" text-anchor="middle" font-size="11" fill="#51666c">7</text>
+    <text x="799" y="329" text-anchor="middle" font-size="11" fill="#51666c">7</text>
+    <text x="977" y="172" text-anchor="middle" font-size="11" fill="#51666c">8</text>
+    <text x="799" y="351" text-anchor="middle" font-size="11" fill="#51666c">8</text>
+    <rect x="812" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="834" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="856" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="878" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="900" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="922" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="944" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="966" y="182" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="812" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="834" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="856" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="878" y="204" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="900" y="204" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="922" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="944" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="966" y="204" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="812" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="834" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="856" y="226" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="878" y="226" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="900" y="226" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="922" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="944" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="966" y="226" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="812" y="248" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="834" y="248" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="856" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="878" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="900" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="922" y="248" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="944" y="248" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="966" y="248" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="812" y="270" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="834" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="856" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="878" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="900" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="922" y="270" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="944" y="270" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="966" y="270" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="812" y="292" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="834" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="856" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="878" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="900" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="922" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="944" y="292" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="966" y="292" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="812" y="314" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="834" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="856" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="878" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="900" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="922" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="944" y="314" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="966" y="314" width="22" height="22" fill="#f0f5f5" stroke="#c8dadd" />
+    <rect x="812" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="834" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="856" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="878" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="900" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="922" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="944" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <rect x="966" y="336" width="22" height="22" fill="#287985" stroke="#c8dadd" />
+    <text x="802" y="393" fill="#435b63">Matches drawing</text>
+  </g>
+</svg>
